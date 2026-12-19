@@ -2,6 +2,9 @@
 
 A responsive single-page UPI QR generator with editable UPI ID, payee name, amount, and payment note.
 
+## Live Demo
+https://devdeep-rakshit.github.io/upi-qr-maker/
+
 ## Run
 Open `index.html` in a modern browser. No build step is required.
 
